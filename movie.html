@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Details</title>
+    <link rel="stylesheet" href="movie.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="body">
+    <div class="container" id="container">
+      <div class="movie-card">
+        <div class="poster-section">
+          <div class="poster" id="poster"></div>
+        </div>
+
+        <div class="details">
+          <h1 id="movie-title"></h1>
+          <p id="year"></p>
+          <p id="description"></p>
+
+          <div class="buttons">
+            <button class="btn stream" id="stream">Stream Now</button>
+            <button class="btn trailer">Watch Trailer</button>
+            <div>
+              <button class="btn add" id="add">Add to category</button>
+              <span id="dropdown">
+                <button class="btn dropdown-option" data-category="will-watch">
+                  Will watch
+                </button>
+                <button class="btn dropdown-option" data-category="watching">
+                  Watching
+                </button>
+                <button class="btn dropdown-option" data-category="watched">
+                  Watched
+                </button>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

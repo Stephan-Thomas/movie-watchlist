@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Watchlist</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="logo">
+          <svg fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M4 4H8V8H4V4ZM10 4H14V8H10V4ZM16 4H20V8H16V4ZM4 10H8V14H4V10ZM10 10H14V14H10V10ZM16 10H20V14H16V10ZM4 16H8V20H4V16ZM10 16H14V20H10V16ZM16 16H20V20H16V16Z"
+            ></path>
+          </svg>
+          <h2>Movie Watchlist</h2>
+        </div>
+        <nav class="nav">
+          <a href="/index.html">Home</a>
+          <a href="#" class="active">Watchlist</a>
+          <!-- <a href="/movie.html">Discover</a> -->
+        </nav>
+        <div class="header-right">
+          <div class="search">
+            <input type="text" placeholder="Search movies..." />
+          </div>
+          <button class="icon-btn">🔔</button>
+          <div
+            class="avatar"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFInm6cmKMS0x_0hOlaYZITamdwOWhi3uhJOBKNvKSug6hV1xmGGCFRLhBVnEytzmx6HrLsMMrFwtYiHx79PWvRk-JAFjqKR4I5tBxvdArQ3ZJ7WhWm5gPWQhwjqpFWj3mUPRx4a3NeWuxUTC8Y1VllZYWvVw3ixCdZDnFSAogiLlz44SiEKpYor0uSiYONzHaN0gdCN77-MlEHz80sV2yezMuJRaGA3r4WUpPR9OmFlNgkjSlJKZnGup2Yy7hdYoO3PYPVIgaf3aR');
+            "
+          ></div>
+        </div>
+      </header>
+
+      <main class="main">
+        <h1>My Watchlist</h1>
+        <div class="columns">
+          <!-- Will Watch -->
+          <div class="column" id="will-watch" data-category="will-watch"></div>
+
+          <!-- Watching -->
+          <div class="column" id="watching" data-category="watching"></div>
+
+          <!-- Watched -->
+          <div class="column" id="watched" data-category="watched"></div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

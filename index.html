@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Watchlist</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <article class="hero-article">
+        <header class="header">
+          <div class="overlay"></div>
+          <div class="logo">
+            <div class="icon">
+              <svg fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"
+                ></path>
+              </svg>
+            </div>
+            <h2>Movie Watchlist</h2>
+          </div>
+
+          <nav class="nav">
+            <a href="#">Home</a>
+            <a href="/dashboard.html">My Watchlist</a>
+            <!-- <a href="/movie.html">Discover</a> -->
+          </nav>
+
+          <div class="actions">
+            <button class="btn primary">Login</button>
+            <button class="btn secondary">Sign Up</button>
+          </div>
+        </header>
+        <div class="hero">
+          <h1>Complete Watchlist</h1>
+          <p>
+            Create your ultimate movie watchlist by choosing from different
+            categories of movies.
+          </p>
+          <div class="search-bar">
+            <input
+              type="text"
+              id="search-bar"
+              placeholder="Search for movies..."
+            />
+            <button id="search">search</button>
+            <div class="results" id="results"></div>
+          </div>
+          <p id="warning"></p>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>

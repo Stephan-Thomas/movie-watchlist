@@ -1,0 +1,185 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #101622;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111827;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #282e39;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo svg {
+  width: 24px;
+  height: 24px;
+  color: #0984e3;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a.active {
+  color: #0984e3;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  color: #0984e3;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search input {
+  padding: 0.6rem 1rem;
+  background-color: #282e39;
+  border: none;
+  border-radius: 6px;
+  color: white;
+}
+
+.icon-btn {
+  background-color: #282e39;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.main {
+  padding: 2rem;
+  flex: 1;
+}
+
+.main h1 {
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.columns {
+  display: flex;
+  gap: 20px;
+}
+
+.column {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 300px;
+  padding: 1rem;
+}
+
+.column h3 {
+  border-bottom: 1px solid #282e39;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.movie {
+  background-color: #101622;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  transition: transform 0.3s;
+}
+
+.movie:hover {
+  transform: scale(1.03);
+}
+
+.movie img {
+  width: 100px;
+  height: 150px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.info .year {
+  color: #9da6b9;
+  font-size: 0.85rem;
+}
+
+.info .desc {
+  color: #9da6b9;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 0.7rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.btn.green {
+  background-color: #00b894;
+}
+
+.btn.gold {
+  background-color: #ffd700;
+  color: black;
+}
+
+.btn.blue {
+  background-color: #0984e3;
+}
+
+.column div {
+  padding: 8px;
+  background: #202020;
+  margin: 5px 0;
+  color: #fff;
+  border-radius: 6px;
+}
